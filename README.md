@@ -1,12 +1,12 @@
 ## Live status
 
-**Latest published data:** [November 28, 2026](https://github.com/CYBERMED1C/Daily-Bad-Known-Hashes/blob/main/2026/11/28/evidence.csv)
+**Latest published data:** [November 29, 2026](https://github.com/CYBERMED1C/Daily-Bad-Known-Hashes/blob/main/2026/11/29/evidence.csv)
 
-- **Publication health:** 🟢 Healthy — Daily and weekly data for November 28 were verified on GitHub before branch publication.
-- **IOC validation health:** 🟢 Healthy — All 6 new SHA-256 hashes passed provenance, legitimate-tool, novelty and cross-file checks.
-- **Research collection health:** 🟡 Warning — News, government and vendor review used indexed URLhaus delivery evidence; some sources were inaccessible.
+- **Publication health:** 🟢 Healthy — November 29 daily and weekly data were read back and verified on GitHub before branch publication.
+- **IOC validation health:** 🟢 Healthy — All 3 new hashes passed source, format, duplicate, legitimate-tool and cross-file checks.
+- **Research collection health:** 🟡 Warning — News, government, vendor and published Triage reports were reviewed; indexed delivery evidence and source-access gaps are documented.
 
-**Last successful IOC publication:** 2026-11-28 16:17 UTC.
+**Last successful IOC publication:** 2026-11-29 16:15 UTC.
 
 **Daily schedule:** Active — 8:00 AM Pacific time (America/Los_Angeles).
 
