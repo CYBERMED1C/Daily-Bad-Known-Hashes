@@ -1,8 +1,8 @@
 ## Live status
 
-**Latest published data:** [November 30, 2026](https://github.com/CYBERMED1C/Daily-Bad-Known-Hashes/blob/main/2026/11/30/evidence.csv)
+**Latest published data:** [December 1, 2026](https://github.com/CYBERMED1C/Daily-Bad-Known-Hashes/blob/main/2026/12/01/evidence.csv)
 
-**Last successful IOC publication:** 2026-11-30 16:12 UTC.
+**Last successful IOC publication:** 2026-12-01 16:22 UTC.
 
 > [!IMPORTANT]
 > **TLP:CLEAR**
